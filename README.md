@@ -47,6 +47,8 @@ Run the starter first. It shows how to ask for a customer name. Fill in the menu
 
 Use the scoring bands and expected output in the [exam brief](BRIEF.md). AI assistance, copying, and unauthorized help are prohibited during the exam.
 
+See the [build order and definition of done](BRIEF.md#build-it-in-this-order) for a quick worked check and what to finish before submitting.
+
 ## Check and submit your work
 
 ```sh

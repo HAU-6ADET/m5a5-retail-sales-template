@@ -5,6 +5,18 @@ String? readLine(String label) {
   return stdin.readLineSync()?.trim();
 }
 
+int? readWholeNumber(String label) {
+  final text = readLine(label);
+  return text == null ? null : int.tryParse(text);
+}
+
+double? readDecimal(String label) {
+  final text = readLine(label);
+  return text == null ? null : double.tryParse(text);
+}
+
+String pesos(num value) => 'PHP ${value.toStringAsFixed(2)}';
+
 void showMenu() {
   print('Product menu');
   // TODO: Display the product codes, names, and prices from the brief.
@@ -18,7 +30,8 @@ void main() {
 
   print('Customer: $customer');
   showMenu();
-  // TODO: Prompt for a product code and parse the response.
+  // Step 1: Complete the menu, then read a product code and quantity.
+  // The input helpers parse numbers. Your logic decides which values to retry.
 
   // TODO: Validate the name and membership status.
   // TODO: Use a switch to look up the product and validate the quantity.

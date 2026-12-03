@@ -12,6 +12,26 @@ The [Dart syntax reference](DART_REFERENCE.md) is permitted during the exam. Fol
 
 - **Prohibited.** No web searches, external documentation, other repositories, chat apps, help from other people, or copied code. Disable GitHub Copilot and any other AI or code-generation extensions before you start. Do not use ChatGPT or other AI tools. Work individually.
 
+## Build it in this order
+
+1. Get one product working. Fill in the menu from the product table. For one valid code and quantity, look up the price and compute the gross amount.
+2. Finish one sale. Apply the discount and tax, read a valid payment, and print a receipt. Run the quick check below before adding another customer.
+3. Add the retries and empty-order path. Reject a bad code, an invalid quantity, and an insufficient payment without throwing away good input. Code 0 cancels an empty order.
+4. Add the customer loop and report. Reset each order, update session totals only after payment, and verify the two-customer example in the brief.
+
+## Quick checkpoint
+
+Regular customer, one keyboard, code 0, then PHP 1,000.00 cash. The gross is PHP 850.00, discount PHP 0.00, tax PHP 102.00, payable PHP 952.00, and change PHP 48.00. When you close, the report should show one paid sale and PHP 952.00 collected.
+
+## Definition of done
+
+- The program runs, and its menu matches the product table.
+- A valid order gives the expected receipt. Invalid inputs retry the relevant prompt, and an empty order skips payment and totals.
+- Two paid customers get consecutive receipt numbers, and the closing report matches the totals in the brief.
+- Your finished lib/main.dart is pushed to your private activity repo. Submit the GitHub URL containing /commit/ in Canvas.
+
+If you run out of time, submit the best runnable commit you have. The rubric awards points for the parts that work. A working single sale is a good checkpoint even if the report is unfinished.
+
 ## 1. Problem scenario
 
 A retail store needs a console-based cashier system that processes multiple customers, accepts multiple product orders, calculates discounts and simulated sales tax, validates payment, prints receipts and generates an end-of-session sales report. Develop the system using Dart and keyboard input.
