@@ -4,7 +4,7 @@
 
 **Kind:** individual Dart prelim exam. You have 90 minutes. The exam is worth 100 points.
 
-Build a console cashier that takes orders from multiple customers, validates input, applies a discount and simulated sales tax, accepts payment, and prints receipts and a closing report. The complete [exam brief](BRIEF.html) gives the product prices, discount tiers, receipt fields, examples, and detailed scoring bands.
+Build a console cashier that takes orders from multiple customers, validates input, applies a discount and simulated sales tax, accepts payment, and prints receipts and a closing report. The complete [exam brief](BRIEF.md) gives the product prices, discount tiers, receipt fields, examples, and detailed scoring bands.
 
 ## Before you start
 
@@ -35,7 +35,7 @@ Run the starter first. It asks for a customer name, displays the product menu, a
 | Code quality | 5 |
 | **Total** | **100** |
 
-Use the scoring bands and expected output in the [exam brief](BRIEF.html). AI assistance, copying, and unauthorized help are prohibited during the exam.
+Use the scoring bands and expected output in the [exam brief](BRIEF.md). AI assistance, copying, and unauthorized help are prohibited during the exam.
 
 ## Check and submit your work
 

@@ -1,0 +1,126 @@
+# Hands-on Skills Examination: Retail Store Sales and Transaction System
+
+**Dart Programming | Individual examination | 90 minutes | 100 points**
+
+## 1. Problem scenario
+
+A retail store needs a console-based cashier system that processes multiple customers, accepts multiple product orders, calculates discounts and simulated sales tax, validates payment, prints receipts and generates an end-of-session sales report. Develop the system using Dart and keyboard input.
+
+## 2. Product menu
+
+| Code | Product | Unit price (PHP) |
+| --- | --- | --- |
+| 101 | Keyboard | 850.00 |
+| 102 | Mouse | 450.00 |
+| 103 | USB Flash Drive | 650.00 |
+| 104 | Headset | 1,200.00 |
+| 105 | Webcam | 1,500.00 |
+| 0 | Finish order | — |
+
+## 3. Functional requirements
+
+1. Accept a nonempty customer name and membership status (Y/N, case insensitive).
+2. Display the product menu and repeatedly accept product codes and positive integer quantities. Use switch-case to identify products. Calculate item subtotals and accumulate total quantity and gross amount. Code 0 ends ordering; repeated product codes are allowed.
+3. Reject invalid codes, nonnumeric quantities and zero or negative quantities. Re-prompt the relevant field without losing valid orders. Selecting 0 before any purchase cancels the order, skips checkout and proceeds to the prompt for another customer.
+4. Determine one discount rate using the table below and if-else if-else statements.
+5. Calculate discounted subtotal, simulated 12% sales tax and total payable. Repeatedly request a valid, finite cash payment at least equal to the total payable. Each retry replaces the previous payment; do not accumulate failed payments.
+6. Print the receipt in the required format below after successful payment. Increment transaction number only for a completed sale.
+7. Ask whether to process another customer (Y/N, case insensitive); validate the response. Reset customer-specific totals for each new customer but preserve session totals.
+8. When the cashier chooses N, print the sales report described below.
+
+## 4. Discount rules
+
+| Gross purchase subtotal (PHP) | Regular | Member |
+| --- | --- | --- |
+| Below 2,000 | 0% | 3% |
+| 2,000 to below 5,000 | 5% | 8% |
+| 5,000 to below 10,000 | 10% | 13% |
+| 10,000 and above | 15% | 18% |
+
+## 5. Computation rules
+
+Prices are tax-exclusive for this simulation. Apply the discount before the 12% tax. Round the discount and tax to centavos before computing totals. Display monetary amounts to two decimal places.
+
+| Value | Formula |
+| --- | --- |
+| Item subtotal | Unit price × quantity |
+| Gross amount | Sum of item subtotals |
+| Discount amount | Gross amount × discount rate |
+| Net subtotal | Gross amount − discount amount |
+| Sales tax | Net subtotal × 0.12 |
+| Total payable | Net subtotal + sales tax |
+| Change | Cash payment − total payable |
+
+## 6. Required receipt format
+
+Use the following layout as the required output format. Include every field, section divider, clear labels and two decimal places. Align monetary values for readability. Transaction numbers must be sequential; the sample values must be computed dynamically, not hard-coded. Comma separators and four-digit transaction padding are optional.
+
+```text
+============================================
+           ABC RETAIL STORE
+            CUSTOMER RECEIPT
+============================================
+Transaction No. : 0001
+Customer        : Juan Dela Cruz
+Membership      : Member
+--------------------------------------------
+Total Items     : 7
+Gross Amount    : PHP 6,200.00
+Discount (13%)  : PHP   806.00
+Net Subtotal    : PHP 5,394.00
+Sales Tax (12%) : PHP   647.28
+--------------------------------------------
+TOTAL PAYABLE   : PHP 6,041.28
+Cash Payment    : PHP 6,500.00
+CHANGE          : PHP   458.72
+============================================
+          Thank you for shopping!
+============================================
+```
+
+**Sample inputs:** Member; product 101 × 2, product 104 × 3, product 102 × 2, code 0; payment PHP 6,500.00. A payment of PHP 5,000.00 must be rejected.
+
+## 7. Multiple transactions and end-of-session report
+
+After each completed or cancelled order, prompt: `Process another customer? (Y/N):` When N is selected, show the following report. Count only paid transactions. Total sales collected is the sum of amounts payable, not cash tendered. Average transaction value is total sales divided by completed transactions; highest transaction is the maximum payable. If no transaction is completed, show zero for all values.
+
+Example: after the first customer above, a regular customer purchases two keyboards and one webcam (gross PHP 3,200.00), pays the exact amount, and selects N.
+
+```text
+============================================
+          END-OF-SESSION SALES REPORT
+============================================
+Total Transactions : 2
+Total Items Sold   : 10
+Gross Sales        : PHP 9,400.00
+Total Discounts    : PHP   966.00
+Total Sales Tax    : PHP 1,012.08
+Total Sales        : PHP 9,446.08
+Average Sale       : PHP 4,723.04
+Highest Sale       : PHP 6,041.28
+============================================
+```
+
+## 8. Required programming constructs
+
+Use dart:io, stdin.readLineSync(), appropriate numeric parsing, int, double, String and bool, arithmetic and logical operators, compound assignment, if-else if-else, switch-case, while for validation, do-while for multiple customers, nested loops, string interpolation and toStringAsFixed(2). No Flutter, database, classes or external packages are required. The program must run using the Dart SDK.
+
+## 9. Grading rubric (100 points)
+
+| Criterion | Excellent | Satisfactory | Developing | Not demonstrated |
+| --- | --- | --- | --- | --- |
+| Input and data types (10) | 10 – All inputs and conversions work | 7 – Minor input issues | 4 – Several input errors | 0 – Absent |
+| Product selection (10) | 10 – All codes correctly handled using switch-case | 7 – Minor selection issues | 4 – Incomplete selection | 0 – Absent |
+| Loops and nested loops (20) | 20 – Ordering, validation and customer loops work; totals reset correctly | 15 – Minor loop issues | 10 – Major loop or termination issues | 0 – No functional loops |
+| Conditions and discount (15) | 15 – All rates and boundaries correct | 11 – Minor errors | 7 – Incomplete logic | 0 – Absent |
+| Arithmetic (15) | 15 – All calculations and rounding accurate | 11 – Minor errors | 7 – Multiple errors | 0 – No correct computation |
+| Input validation (10) | 10 – All invalid inputs handled without crashing | 7 – Most handled | 4 – Limited validation | 0 – Absent |
+| Receipt (5) | 5 – Complete required fields and readable format | 4 – Minor omissions or formatting issues | 2 – Incomplete receipt | 0 – Absent |
+| Sales summary (10) | 10 – All values correct including empty session | 7 – Minor errors | 4 – Incomplete or incorrect report | 0 – Absent |
+| Code quality (5) | 5 – Clear names and consistent indentation | 4 – Minor issues | 2 – Poor organization | 0 – Absent |
+
+## 10. Submission and examination rules
+
+Submit only your Dart source file through the designated Canvas Assignment. Filename: `LASTNAME_FIRSTNAME_SKILLEXAM.dart`.
+
+This is an individual examination. AI-assisted coding tools, copying code, and unauthorized assistance are prohibited. Suspected unauthorized assistance will be flagged for verification, not treated as conclusive proof by itself. The instructor may require a live explanation, code tracing or modification. Confirmed violations are handled under university academic integrity policies. Follow the instructor's late submission policy.
