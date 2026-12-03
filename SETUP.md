@@ -1,4 +1,4 @@
-# Set up your M5A1 activity
+# Set up Retail Store Sales
 
 New to Git, or not sure what clone, commit and push mean? Read **[Git basics](https://github.com/HAU-6ADET/m1a0-classcode-yourname/blob/main/GIT-BASICS.md)** first. It explains every Git step in this guide and what to do when one goes wrong.
 
@@ -8,11 +8,22 @@ You need Git, Visual Studio Code and an internet connection. Install Dart 3.11.5
 
 Accept the invitation to [HAU-6ADET](https://github.com/HAU-6ADET). If the instructor already gave you an activity repo, use it. Otherwise, choose **Use this template → Create a new repository** on the starter, set the owner to **HAU-6ADET**, and choose **Private**.
 
-Name your repo `m5a5-CLASSCODE-USERNAME`. Replace CLASSCODE with the numeric class code shown in your Canvas course and USERNAME with your GitHub username. The required prefix is `m5a1-CLASSCODE-` with your actual class code. Use your activity repo for the code and your separate student workspace for notes.
+Name your repo `m5a5-CLASSCODE-USERNAME`. Replace CLASSCODE with the numeric class code shown in your Canvas course and USERNAME with your GitHub username. The required prefix is `m5a5-CLASSCODE-` with your actual class code. Use your activity repo for the code and your separate student workspace for notes.
 
-## Download and start the launcher
+## Open the starter while it is private
 
-Use the launcher for your computer. Each one downloads GitHub CLI if needed, with no admin rights.
+Sign in to GitHub and open your activity copy. In VS Code, use **Git: Clone** and select the repository or paste its HTTPS URL. Sign in through the browser when asked. Open the cloned folder and run the program.
+
+~~~sh
+dart pub get
+dart run lib/main.dart
+~~~
+
+For the Canvas exam, you can also open **lib/main.dart** in the authorized starter, copy the file into a local folder, and run it with the Dart SDK. You only need to upload the finished Dart file. Confirm access before the exam clock starts.
+
+## Optional shared-lab launcher
+
+Run the commands below only when your instructor confirms the launcher download is available. Private repositories require the authenticated setup above. Each launcher downloads GitHub CLI if needed, with no admin rights.
 
 **Mac:** open **Terminal**, paste this command and press Enter.
 

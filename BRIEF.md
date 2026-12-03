@@ -2,6 +2,8 @@
 
 **Dart Programming | Individual examination | 90 minutes | 100 points**
 
+The [Dart syntax reference](DART_REFERENCE.md) is permitted during the exam. Follow the exam brief for all other rules.
+
 ## 1. Problem scenario
 
 A retail store needs a console-based cashier system that processes multiple customers, accepts multiple product orders, calculates discounts and simulated sales tax, validates payment, prints receipts and generates an end-of-session sales report. Develop the system using Dart and keyboard input.

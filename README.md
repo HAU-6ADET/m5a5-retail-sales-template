@@ -10,6 +10,8 @@ Build a console cashier that takes orders from multiple customers, validates inp
 
 Follow the [setup guide](SETUP.md) if you are using the GitHub starter. Create a private copy with the name pattern **m5a5-CLASSCODE-USERNAME** and fill in student.json in your own copy. The starter uses the Dart SDK and runs from lib/main.dart. The Canvas submission is a single executable Dart file.
 
+The [Dart syntax reference](DART_REFERENCE.md) is permitted during the exam. Follow the exam brief for all other rules.
+
 ## What to build
 
 Run the starter first. It asks for a customer name, displays the product menu, and accepts one product code. Work through the TODOs in lib/main.dart, starting with one valid item. Once a single order works, add the payment retries and the loop for multiple customers.
