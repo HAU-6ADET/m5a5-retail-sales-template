@@ -123,6 +123,6 @@ Use dart:io, stdin.readLineSync(), appropriate numeric parsing, int, double, Str
 
 ## 10. Submission and examination rules
 
-Submit only your Dart source file through the designated Canvas Assignment. Filename: `LASTNAME_FIRSTNAME_SKILLEXAM.dart`.
+Submit the full GitHub URL of the commit that contains your finished Dart source in lib/main.dart. Open the commit page in your private activity repository and copy the URL containing /commit/.
 
 This is an individual examination. AI-assisted coding tools, copying code, and unauthorized assistance are prohibited. Suspected unauthorized assistance will be flagged for verification, not treated as conclusive proof by itself. The instructor may require a live explanation, code tracing or modification. Confirmed violations are handled under university academic integrity policies. Follow the instructor's late submission policy.

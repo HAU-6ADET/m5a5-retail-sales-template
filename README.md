@@ -8,7 +8,7 @@ Build a console cashier that takes orders from multiple customers, validates inp
 
 ## Before you start
 
-Follow the [setup guide](SETUP.md) if you are using the GitHub starter. Create a private copy with the name pattern **m5a5-CLASSCODE-USERNAME** and fill in student.json in your own copy. The starter uses the Dart SDK and runs from lib/main.dart. The Canvas submission is a single executable Dart file.
+Follow the [setup guide](SETUP.md) if you are using the GitHub starter. Create a private copy with the name pattern **m5a5-CLASSCODE-USERNAME** and fill in student.json in your own copy. The starter uses the Dart SDK and runs from lib/main.dart. Submit the exact GitHub commit link in Canvas.
 
 The [Dart syntax reference](DART_REFERENCE.md) is permitted during the exam. Follow the exam brief for all other rules.
 
@@ -46,7 +46,7 @@ dart run lib/main.dart
 dart analyze
 ```
 
-Run the sample transactions from the brief and also try an empty order and an insufficient payment. Save a copy of your finished source as **LASTNAME_FIRSTNAME_SKILLEXAM.dart**. Upload that one file in the Canvas exam assignment.
+Run the sample transactions from the brief and also try an empty order and an insufficient payment. Commit and push your finished lib/main.dart to your private activity repo. On GitHub, open the finished commit, copy its full URL containing **/commit/**, and submit that URL using **Website URL** in Canvas.
 
 ---
 
