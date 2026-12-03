@@ -26,14 +26,10 @@ void main() {
   showMenu();
   final productCode = readLine('Product code: ');
   if (productCode == null) return;
-  if (productCode == '0') {
-    print('Order cancelled.');
-    return;
-  }
 
   // TODO: Validate the name and membership status.
   // TODO: Use a switch to look up the product and validate the quantity.
-  // TODO: Repeat ordering, then calculate the discount, tax, and amount due.
+  // TODO: Repeat ordering and handle empty orders, then calculate the discount, tax, and amount due.
   // TODO: Validate payment, print a receipt, and record the completed sale.
   // TODO: Repeat for each customer and print the closing sales report.
   print('Entered product code: $productCode');

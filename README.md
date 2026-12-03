@@ -2,7 +2,7 @@
 
 [![Made with Codex](https://img.shields.io/badge/Made_with-Codex-D97757)](https://tjakoen.github.io/notes/ten-times-zero)
 
-**Kind:** individual Dart prelim exam. You have 90 minutes. The exam is worth 100 points.
+**Kind:** individual Dart prelim exam. You have 120 minutes. The exam is worth 100 points.
 
 Build a console cashier that takes orders from multiple customers, validates input, applies a discount and simulated sales tax, accepts payment, and prints receipts and a closing report. The complete [exam brief](BRIEF.md) gives the product prices, discount tiers, receipt fields, examples, and detailed scoring bands.
 

@@ -1,6 +1,6 @@
 # Hands-on Skills Examination: Retail Store Sales and Transaction System
 
-**Dart Programming | Individual examination | 90 minutes | 100 points**
+**Dart Programming | Individual examination | 120 minutes | 100 points**
 
 The [Dart syntax reference](DART_REFERENCE.md) is permitted during the exam. Follow the exam brief for all other rules.
 
