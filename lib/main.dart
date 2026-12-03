@@ -6,15 +6,9 @@ String? readLine(String label) {
 }
 
 void showMenu() {
-  print('''
-Product menu
-101  Keyboard          PHP 850.00
-102  Mouse             PHP 450.00
-103  USB Flash Drive    PHP 650.00
-104  Headset          PHP 1,200.00
-105  Webcam           PHP 1,500.00
-  0  Finish order
-''');
+  print('Product menu');
+  // TODO: Display the product codes, names, and prices from the brief.
+  print('0 Finish order');
 }
 
 void main() {
@@ -24,13 +18,11 @@ void main() {
 
   print('Customer: $customer');
   showMenu();
-  final productCode = readLine('Product code: ');
-  if (productCode == null) return;
+  // TODO: Prompt for a product code and parse the response.
 
   // TODO: Validate the name and membership status.
   // TODO: Use a switch to look up the product and validate the quantity.
   // TODO: Repeat ordering and handle empty orders, then calculate the discount, tax, and amount due.
   // TODO: Validate payment, print a receipt, and record the completed sale.
   // TODO: Repeat for each customer and print the closing sales report.
-  print('Entered product code: $productCode');
 }

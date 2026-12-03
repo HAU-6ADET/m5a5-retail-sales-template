@@ -10,6 +10,8 @@ A retail store needs a console-based cashier system that processes multiple cust
 
 ## 2. Product menu
 
+Fill in the menu with the codes, names, and prices below. Use the customer-name prompt as a reference, then write the product-code prompt and parsing yourself.
+
 | Code | Product | Unit price (PHP) |
 | --- | --- | --- |
 | 101 | Keyboard | 850.00 |

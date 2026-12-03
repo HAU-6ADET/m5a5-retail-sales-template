@@ -14,7 +14,7 @@ The [Dart syntax reference](DART_REFERENCE.md) is permitted during the exam. Fol
 
 ## What to build
 
-Run the starter first. It asks for a customer name, displays the product menu, and accepts one product code. Work through the TODOs in lib/main.dart, starting with one valid item. Once a single order works, add the payment retries and the loop for multiple customers.
+Run the starter first. It shows how to ask for a customer name. Fill in the menu with the codes, names, and prices in the brief, then write the product-code prompt and parsing. Work through the remaining TODOs in lib/main.dart, starting with one valid item. Once a single order works, add the payment retries and the loop for multiple customers.
 
 1. Accept the customer's name and membership status. Show the product menu and use a switch to select each product.
 2. Ask for a positive whole quantity. Keep accepting products until the customer finishes the order. An empty order cancels checkout.
