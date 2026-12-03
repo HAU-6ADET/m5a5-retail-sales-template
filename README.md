@@ -1,11 +1,49 @@
-# Retail Store Sales and Transaction System
+# 🛒 M5A5: Retail Store Sales and Transaction System
 
-Open BRIEF.html in a browser for the exam instructions and rubric. The starter runs with the Dart SDK.
+[![Made with Codex](https://img.shields.io/badge/Made_with-Codex-D97757)](https://tjakoen.github.io/notes/ten-times-zero)
+
+**Kind:** individual Dart prelim exam. You have 90 minutes. The exam is worth 100 points.
+
+Build a console cashier that takes orders from multiple customers, validates input, applies a discount and simulated sales tax, accepts payment, and prints receipts and a closing report. The complete [exam brief](BRIEF.html) gives the product prices, discount tiers, receipt fields, examples, and detailed scoring bands.
+
+## Before you start
+
+Follow the [setup guide](SETUP.md) if you are using the GitHub starter. Create a private copy with the name pattern **m5a5-CLASSCODE-USERNAME** and fill in student.json in your own copy. The starter uses the Dart SDK and runs from lib/main.dart. The Canvas submission is a single executable Dart file.
+
+## What to build
+
+1. Accept the customer's name and membership status. Show the product menu and use a switch to select each product.
+2. Ask for a positive whole quantity. Keep accepting products until the customer finishes the order. An empty order cancels checkout.
+3. Apply the one qualifying discount, then calculate the simulated 12% sales tax. Round the discount and tax to centavos before computing the payable amount.
+4. Retry invalid or insufficient cash payments. Print a receipt once payment succeeds.
+5. Offer to process another customer. At closing, report the paid transactions, quantities, sales totals, average, and highest sale.
+
+## How it is graded
+
+| Criterion | Points |
+|---|---:|
+| Input and data types | 10 |
+| Product selection using switch-case | 10 |
+| Loops and nested loops | 20 |
+| Conditions and discount | 15 |
+| Arithmetic and rounding | 15 |
+| Input validation | 10 |
+| Receipt | 5 |
+| Sales summary | 10 |
+| Code quality | 5 |
+| **Total** | **100** |
+
+Use the scoring bands and expected output in the [exam brief](BRIEF.html). AI assistance, copying, and unauthorized help are prohibited during the exam.
+
+## Check and submit your work
 
 ```sh
 dart run lib/main.dart
+dart analyze
 ```
 
-Rename the finished source file to LASTNAME_FIRSTNAME_SKILLEXAM.dart and upload that file in Canvas.
+Run the sample transactions from the brief and also try an empty order and an insufficient payment. Save a copy of your finished source as **LASTNAME_FIRSTNAME_SKILLEXAM.dart**. Upload that one file in the Canvas exam assignment.
 
-Follow the [setup guide](SETUP.md) to create your private copy. Fill in student.json there. Run dart pub get, dart analyze, and dart test before you push.
+---
+
+[How I use Codex](https://tjakoen.github.io/notes/ten-times-zero)
