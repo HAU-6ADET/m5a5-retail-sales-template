@@ -4,6 +4,14 @@
 
 The [Dart syntax reference](DART_REFERENCE.md) is permitted during the exam. Follow the exam brief for all other rules.
 
+## Allowed tools and resources
+
+- **Allowed.** Use Visual Studio Code to edit your own code and its integrated terminal to run Dart and Git. Use GitHub only to open the assigned starter, work in your own private activity repository, push your work, and copy your commit link. You may consult the supplied Dart syntax reference.
+
+- **Canvas.** Use Canvas only to read the activity instructions and submit your GitHub commit URL.
+
+- **Prohibited.** No web searches, external documentation, other repositories, chat apps, help from other people, or copied code. Disable GitHub Copilot and any other AI or code-generation extensions before you start. Do not use ChatGPT or other AI tools. Work individually.
+
 ## 1. Problem scenario
 
 A retail store needs a console-based cashier system that processes multiple customers, accepts multiple product orders, calculates discounts and simulated sales tax, validates payment, prints receipts and generates an end-of-session sales report. Develop the system using Dart and keyboard input.

@@ -6,6 +6,14 @@
 
 Build a console cashier that takes orders from multiple customers, validates input, applies a discount and simulated sales tax, accepts payment, and prints receipts and a closing report. The complete [exam brief](BRIEF.md) gives the product prices, discount tiers, receipt fields, examples, and detailed scoring bands.
 
+## Allowed tools and resources
+
+- **Allowed.** Use Visual Studio Code to edit your own code and its integrated terminal to run Dart and Git. Use GitHub only to open the assigned starter, work in your own private activity repository, push your work, and copy your commit link. You may consult the supplied Dart syntax reference.
+
+- **Canvas.** Use Canvas only to read the activity instructions and submit your GitHub commit URL.
+
+- **Prohibited.** No web searches, external documentation, other repositories, chat apps, help from other people, or copied code. Disable GitHub Copilot and any other AI or code-generation extensions before you start. Do not use ChatGPT or other AI tools. Work individually.
+
 ## Before you start
 
 Follow the [setup guide](SETUP.md) if you are using the GitHub starter. Create a private copy with the name pattern **m5a5-CLASSCODE-USERNAME** and fill in student.json in your own copy. The starter uses the Dart SDK and runs from lib/main.dart. Submit the exact GitHub commit link in Canvas.
