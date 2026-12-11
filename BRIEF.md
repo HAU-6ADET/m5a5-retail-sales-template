@@ -1,5 +1,7 @@
 # Hands-on Skills Examination: Retail Store Sales and Transaction System
 
+**THIS IS AN EXAM. YOUR SUBMISSION REPOSITORY MUST BE IN THE HAU-6ADET ORGANIZATION AND MUST BE PRIVATE.**
+
 **Dart Programming | Individual examination | 120 minutes | 100 points**
 
 The [Dart syntax reference](DART_REFERENCE.md) is permitted during the exam. Follow the exam brief for all other rules.
@@ -30,7 +32,7 @@ Regular customer, one keyboard, code 0, then PHP 1,000.00 cash. The gross is PHP
 - Two paid customers get consecutive receipt numbers, and the closing report matches the totals in the brief.
 - Your finished lib/main.dart is pushed to your private activity repo. Submit the GitHub URL containing /commit/ in Canvas.
 
-If you run out of time, submit the best runnable commit you have. The rubric awards points for the parts that work. A working single sale is a good checkpoint even if the report is unfinished.
+If you run out of time, submit the best runnable commit you have. The rubric awards points for the parts that work. The single-sale criteria in the rubric are worth 75 points.
 
 ## 1. Problem scenario
 
@@ -83,9 +85,9 @@ Prices are tax-exclusive for this simulation. Apply the discount before the 12% 
 | Total payable | Net subtotal + sales tax |
 | Change | Cash payment − total payable |
 
-## 6. Required receipt format
+## 6. Receipt fields and example
 
-Use the following layout as the required output format. Include every field, section divider, clear labels and two decimal places. Align monetary values for readability. Transaction numbers must be sequential; the sample values must be computed dynamically, not hard-coded. Comma separators and four-digit transaction padding are optional.
+Include all receipt fields with clear labels and display money to two decimal places. Any readable layout earns the same credit. Dividers, alignment, commas, and zero padding are optional. Compute values from the order and number completed sales in order.
 
 ```text
 ============================================
@@ -139,17 +141,23 @@ Use dart:io, stdin.readLineSync(), appropriate numeric parsing, int, double, Str
 
 ## 9. Grading rubric (100 points)
 
-| Criterion | Excellent | Satisfactory | Developing | Not demonstrated |
-| --- | --- | --- | --- | --- |
-| Input and data types (10) | 10 – All inputs and conversions work | 7 – Minor input issues | 4 – Several input errors | 0 – Absent |
-| Product selection (10) | 10 – All codes correctly handled using switch-case | 7 – Minor selection issues | 4 – Incomplete selection | 0 – Absent |
-| Loops and nested loops (20) | 20 – Ordering, validation and customer loops work; totals reset correctly | 15 – Minor loop issues | 10 – Major loop or termination issues | 0 – No functional loops |
-| Conditions and discount (15) | 15 – All rates and boundaries correct | 11 – Minor errors | 7 – Incomplete logic | 0 – Absent |
-| Arithmetic (15) | 15 – All calculations and rounding accurate | 11 – Minor errors | 7 – Multiple errors | 0 – No correct computation |
-| Input validation (10) | 10 – All invalid inputs handled without crashing | 7 – Most handled | 4 – Limited validation | 0 – Absent |
-| Receipt (5) | 5 – Complete required fields and readable format | 4 – Minor omissions or formatting issues | 2 – Incomplete receipt | 0 – Absent |
-| Sales summary (10) | 10 – All values correct including empty session | 7 – Minor errors | 4 – Incomplete or incorrect report | 0 – Absent |
-| Code quality (5) | 5 – Clear names and consistent indentation | 4 – Minor issues | 2 – Poor organization | 0 – Absent |
+Start with one working sale for up to 75 points. Accept a customer and their membership status, take an order, compute the amount due, validate payment, and print a receipt. A program that completes the single-sale criteria can earn 75/100 without the multi-customer loop or closing report. Each criterion earns partial credit for the behavior that works.
+
+| Stage | Criterion | Points |
+| --- | --- | ---: |
+| Single sale | Customer name and membership input | 10 |
+| Single sale | Product menu and selection using switch-case | 10 |
+| Single sale | Item quantities, order loop, and gross subtotal | 10 |
+| Single sale | Discount rate and discount amount for members and regular customers | 15 |
+| Single sale | Tax, payable amount, and change with correct rounding | 15 |
+| Single sale | Valid cash payment and retry for invalid or insufficient payment | 10 |
+| Single sale | Readable receipt with the required fields | 5 |
+| Extension | Product and quantity retries, empty-order handling, and another customer with fresh totals and sequential receipts | 10 |
+| Extension | Closing sales report | 10 |
+| Extension | Clear names and consistent indentation | 5 |
+| | **Total** | **100** |
+
+For a quick check, order one keyboard as a regular customer. Enter PHP 900 first and confirm the program asks for payment again. Then enter PHP 1,000. Expect PHP 952.00 payable and PHP 48.00 change. The public test checks student.json only. Use this checkout to check your program.
 
 ## 10. Submission and examination rules
 

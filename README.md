@@ -1,5 +1,7 @@
 # 🛒 M5A5: Retail Store Sales and Transaction System
 
+**THIS IS AN EXAM. YOUR SUBMISSION REPOSITORY MUST BE IN THE HAU-6ADET ORGANIZATION AND MUST BE PRIVATE.**
+
 [![Made with Codex](https://img.shields.io/badge/Made_with-Codex-D97757)](https://tjakoen.github.io/notes/ten-times-zero)
 
 **Kind:** individual Dart prelim exam. You have 120 minutes. The exam is worth 100 points.
@@ -32,20 +34,23 @@ Run the starter first. It shows how to ask for a customer name. Fill in the menu
 
 ## How it is graded
 
-| Criterion | Points |
-|---|---:|
-| Input and data types | 10 |
-| Product selection using switch-case | 10 |
-| Loops and nested loops | 20 |
-| Conditions and discount | 15 |
-| Arithmetic and rounding | 15 |
-| Input validation | 10 |
-| Receipt | 5 |
-| Sales summary | 10 |
-| Code quality | 5 |
-| **Total** | **100** |
+Start with one working sale for up to 75 points. Accept a customer and their membership status, take an order, compute the amount due, validate payment, and print a receipt. A program that completes the single-sale criteria can earn 75/100 without the multi-customer loop or closing report. Each criterion earns partial credit for the behavior that works.
 
-Use the scoring bands and expected output in the [exam brief](BRIEF.md). AI assistance, copying, and unauthorized help are prohibited during the exam.
+| Stage | Criterion | Points |
+| --- | --- | ---: |
+| Single sale | Customer name and membership input | 10 |
+| Single sale | Product menu and selection using switch-case | 10 |
+| Single sale | Item quantities, order loop, and gross subtotal | 10 |
+| Single sale | Discount rate and discount amount for members and regular customers | 15 |
+| Single sale | Tax, payable amount, and change with correct rounding | 15 |
+| Single sale | Valid cash payment and retry for invalid or insufficient payment | 10 |
+| Single sale | Readable receipt with the required fields | 5 |
+| Extension | Product and quantity retries, empty-order handling, and another customer with fresh totals and sequential receipts | 10 |
+| Extension | Closing sales report | 10 |
+| Extension | Clear names and consistent indentation | 5 |
+| | **Total** | **100** |
+
+For a quick check, order one keyboard as a regular customer. Enter PHP 900 first and confirm the program asks for payment again. Then enter PHP 1,000. Expect PHP 952.00 payable and PHP 48.00 change. The public test checks student.json only. Use this checkout to check your program.
 
 See the [build order and definition of done](BRIEF.md#build-it-in-this-order) for a quick worked check and what to finish before submitting.
 

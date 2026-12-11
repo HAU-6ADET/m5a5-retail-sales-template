@@ -83,8 +83,8 @@ do {
 ## Round and display
 
 ~~~dart
-final lengthInCentimeters = (1.276 * 100).round();
-final display = 1.276.toStringAsFixed(2);
+final roundedAmount = (12.346 * 100).round() / 100;
+final display = roundedAmount.toStringAsFixed(2);
 ~~~
 
-The first expression gives an integer, 128. The second gives a string, 1.28. Use the activity's rules to decide when to round a calculation. Format the result when you print it.
+The first line rounds the amount to 12.35 and leaves it as a number for later calculations. The second line produces text for display.
