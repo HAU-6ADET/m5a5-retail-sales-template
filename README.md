@@ -29,12 +29,12 @@ Run the starter first. It shows how to ask for a customer name. Fill in the menu
 1. Accept the customer's name and membership status. Show the product menu and use a switch to select each product.
 2. Ask for a positive whole quantity. Keep accepting products until the customer finishes the order. An empty order cancels checkout.
 3. Apply the one qualifying discount, then calculate the simulated 12% sales tax. Round the discount and tax to centavos before computing the payable amount.
-4. Retry invalid or insufficient cash payments. Print a receipt once payment succeeds.
-5. Offer to process another customer. At closing, report the paid transactions, quantities, sales totals, average, and highest sale.
+4. Print a receipt after valid payment. For the core, reject invalid or insufficient payment with a message and end the order. For extension points, keep the order and retry payment.
+5. For extension points, offer to process another customer and print the closing report.
 
 ## How it is graded
 
-Start with one working sale for up to 75 points. Accept a customer and their membership status, take an order, compute the amount due, validate payment, and print a receipt. A program that completes the single-sale criteria can earn 75/100 without the multi-customer loop or closing report. Each criterion earns partial credit for the behavior that works.
+Start with one working sale for up to 75 points. Accept a customer and their membership status, take an order, compute the amount due, validate payment, and print a receipt. A program that completes the single-sale criteria can earn 75/100. Payment retries, the multi-customer loop, and the closing report earn extension points. Each criterion earns partial credit for the behavior that works.
 
 | Stage | Criterion | Points |
 | --- | --- | ---: |
@@ -43,14 +43,14 @@ Start with one working sale for up to 75 points. Accept a customer and their mem
 | Single sale | Item quantities, order loop, and gross subtotal | 10 |
 | Single sale | Discount rate and discount amount for members and regular customers | 15 |
 | Single sale | Tax, payable amount, and change with correct rounding | 15 |
-| Single sale | Valid cash payment and retry for invalid or insufficient payment | 10 |
+| Single sale | Accept a finite cash payment at least equal to the amount due. Reject invalid or insufficient payment without recording a sale. | 10 |
 | Single sale | Readable receipt with the required fields | 5 |
 | Extension | Product and quantity retries, empty-order handling, and another customer with fresh totals and sequential receipts | 10 |
 | Extension | Closing sales report | 10 |
-| Extension | Clear names and consistent indentation | 5 |
+| Extension | Retry invalid or insufficient payment without losing the order | 5 |
 | | **Total** | **100** |
 
-For a quick check, order one keyboard as a regular customer. Enter PHP 900 first and confirm the program asks for payment again. Then enter PHP 1,000. Expect PHP 952.00 payable and PHP 48.00 change. The public test checks student.json only. Use this checkout to check your program.
+Core check: Order one keyboard as a regular customer and pay PHP 1,000. Expect PHP 952.00 payable and PHP 48.00 change. In a separate run, pay PHP 900 and confirm no sale is recorded. Extension check: Enter PHP 900 and then PHP 1,000 in the same checkout. The program should keep the order and accept the second payment. The public test checks student.json only.
 
 See the [build order and definition of done](BRIEF.md#build-it-in-this-order) for a quick worked check and what to finish before submitting.
 
@@ -61,7 +61,7 @@ dart run lib/main.dart
 dart analyze
 ```
 
-Run the sample transactions from the brief and also try an empty order and an insufficient payment. Commit and push your finished lib/main.dart to your private activity repo. On GitHub, open the finished commit, copy its full URL containing **/commit/**, and submit that URL using **Website URL** in Canvas.
+Run the single-sale check before trying the extension scenarios. Commit and push your finished lib/main.dart to your private activity repo. On GitHub, open the finished commit, copy its full URL containing **/commit/**, and submit that URL using **Website URL** in Canvas.
 
 ---
 

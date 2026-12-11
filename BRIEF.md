@@ -18,7 +18,7 @@ The [Dart syntax reference](DART_REFERENCE.md) is permitted during the exam. Fol
 
 1. Get one product working. Fill in the menu from the product table. For one valid code and quantity, look up the price and compute the gross amount.
 2. Finish one sale. Apply the discount and tax, read a valid payment, and print a receipt. Run the quick check below before adding another customer.
-3. Add the retries and empty-order path. Reject a bad code, an invalid quantity, and an insufficient payment without throwing away good input. Code 0 cancels an empty order.
+3. For extension points, add the retries and empty-order path. Reject a bad code, an invalid quantity, and an insufficient payment without throwing away good input. Code 0 cancels an empty order.
 4. Add the customer loop and report. Reset each order, update session totals only after payment, and verify the two-customer example in the brief.
 
 ## Quick checkpoint
@@ -28,7 +28,7 @@ Regular customer, one keyboard, code 0, then PHP 1,000.00 cash. The gross is PHP
 ## Definition of done
 
 - The program runs, and its menu matches the product table.
-- A valid order gives the expected receipt. Invalid inputs retry the relevant prompt, and an empty order skips payment and totals.
+- A valid payment gives the expected receipt. For the single-sale core, you may show an error and end the order after invalid or insufficient payment. For extension points, retry the relevant prompt and let an empty order skip payment and totals.
 - Two paid customers get consecutive receipt numbers, and the closing report matches the totals in the brief.
 - Your finished lib/main.dart is pushed to your private activity repo. Submit the GitHub URL containing /commit/ in Canvas.
 
@@ -57,7 +57,7 @@ Fill in the menu with the codes, names, and prices below. Use the customer-name 
 2. Display the product menu and repeatedly accept product codes and positive integer quantities. Use switch-case to identify products. Calculate item subtotals and accumulate total quantity and gross amount. Code 0 ends ordering; repeated product codes are allowed.
 3. Reject invalid codes, nonnumeric quantities and zero or negative quantities. Re-prompt the relevant field without losing valid orders. Selecting 0 before any purchase cancels the order, skips checkout and proceeds to the prompt for another customer.
 4. Determine one discount rate using the table below and if-else if-else statements.
-5. Calculate discounted subtotal, simulated 12% sales tax and total payable. Repeatedly request a valid, finite cash payment at least equal to the total payable. Each retry replaces the previous payment; do not accumulate failed payments.
+5. Calculate discounted subtotal, simulated 12% sales tax and total payable. Request a finite cash payment at least equal to the total payable. For the core, you may show an error and end the order after a bad payment. Never record an unpaid sale or print a paid receipt. For the extension, keep the order and ask for another payment. Treat each attempt as a replacement.
 6. Print the receipt in the required format below after successful payment. Increment transaction number only for a completed sale.
 7. Ask whether to process another customer (Y/N, case insensitive); validate the response. Reset customer-specific totals for each new customer but preserve session totals.
 8. When the cashier chooses N, print the sales report described below.
@@ -112,7 +112,7 @@ CHANGE          : PHP   458.72
 ============================================
 ```
 
-**Sample inputs:** Member; product 101 × 2, product 104 × 3, product 102 × 2, code 0; payment PHP 6,500.00. A payment of PHP 5,000.00 must be rejected.
+**Sample inputs:** Member; product 101 × 2, product 104 × 3, product 102 × 2, code 0; payment PHP 6,500.00. A payment of PHP 5,000.00 must be rejected. Re-prompting after rejection earns extension points.
 
 ## 7. Multiple transactions and end-of-session report
 
@@ -137,11 +137,11 @@ Highest Sale       : PHP 6,041.28
 
 ## 8. Required programming constructs
 
-Use dart:io, stdin.readLineSync(), appropriate numeric parsing, int, double, String and bool, arithmetic and logical operators, compound assignment, if-else if-else, switch-case, while for validation, do-while for multiple customers, nested loops, string interpolation and toStringAsFixed(2). No Flutter, database, classes or external packages are required. The program must run using the Dart SDK.
+Use dart:io, stdin.readLineSync(), appropriate numeric parsing, int, double, String and bool, arithmetic and logical operators, compound assignment, if-else if-else, switch-case, an ordering loop, string interpolation and toStringAsFixed(2). For the extensions, use while for validation and do-while for multiple customers. No Flutter, database, classes or external packages are required. The program must run using the Dart SDK.
 
 ## 9. Grading rubric (100 points)
 
-Start with one working sale for up to 75 points. Accept a customer and their membership status, take an order, compute the amount due, validate payment, and print a receipt. A program that completes the single-sale criteria can earn 75/100 without the multi-customer loop or closing report. Each criterion earns partial credit for the behavior that works.
+Start with one working sale for up to 75 points. Accept a customer and their membership status, take an order, compute the amount due, validate payment, and print a receipt. A program that completes the single-sale criteria can earn 75/100. Payment retries, the multi-customer loop, and the closing report earn extension points. Each criterion earns partial credit for the behavior that works.
 
 | Stage | Criterion | Points |
 | --- | --- | ---: |
@@ -150,14 +150,14 @@ Start with one working sale for up to 75 points. Accept a customer and their mem
 | Single sale | Item quantities, order loop, and gross subtotal | 10 |
 | Single sale | Discount rate and discount amount for members and regular customers | 15 |
 | Single sale | Tax, payable amount, and change with correct rounding | 15 |
-| Single sale | Valid cash payment and retry for invalid or insufficient payment | 10 |
+| Single sale | Accept a finite cash payment at least equal to the amount due. Reject invalid or insufficient payment without recording a sale. | 10 |
 | Single sale | Readable receipt with the required fields | 5 |
 | Extension | Product and quantity retries, empty-order handling, and another customer with fresh totals and sequential receipts | 10 |
 | Extension | Closing sales report | 10 |
-| Extension | Clear names and consistent indentation | 5 |
+| Extension | Retry invalid or insufficient payment without losing the order | 5 |
 | | **Total** | **100** |
 
-For a quick check, order one keyboard as a regular customer. Enter PHP 900 first and confirm the program asks for payment again. Then enter PHP 1,000. Expect PHP 952.00 payable and PHP 48.00 change. The public test checks student.json only. Use this checkout to check your program.
+Core check: Order one keyboard as a regular customer and pay PHP 1,000. Expect PHP 952.00 payable and PHP 48.00 change. In a separate run, pay PHP 900 and confirm no sale is recorded. Extension check: Enter PHP 900 and then PHP 1,000 in the same checkout. The program should keep the order and accept the second payment. The public test checks student.json only.
 
 ## 10. Submission and examination rules
 
