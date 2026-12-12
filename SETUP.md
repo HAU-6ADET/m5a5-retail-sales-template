@@ -23,6 +23,24 @@ dart run lib/main.dart
 
 Confirm that you can open, run, and push to your private activity copy before the exam clock starts.
 
+## Start the activity on a lab computer
+
+First, create your **private** activity copy in **HAU-6ADET** as described above. Then run the command for your lab computer.
+
+**Mac.** Open Terminal and run:
+
+```bash
+cd ~ && curl -fsSLO https://raw.githubusercontent.com/HAU-6ADET/m5a5-retail-sales-template/main/start-activity-mac.sh && bash start-activity-mac.sh
+```
+
+**Windows.** Open Windows PowerShell from the Start menu and run:
+
+```powershell
+irm https://raw.githubusercontent.com/HAU-6ADET/m5a5-retail-sales-template/main/start-activity-windows.ps1 | iex
+```
+
+Follow the browser sign-in prompts. From your activity copy on GitHub, open **Code**, select **HTTPS**, and copy the URL. In the terminal that the launcher leaves open, run `git clone` with that URL, then open the cloned folder in VS Code. Run `dart run lib/main.dart` to check that the starter opens.
+
 ## Submit your work
 
 In VS Code, commit and push your work. In your private HAU-6ADET repository on GitHub, open the finished commit. Copy the full URL containing `/commit/` and submit it in Canvas using **Website URL**.
